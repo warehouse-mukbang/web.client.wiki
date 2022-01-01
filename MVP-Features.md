@@ -51,6 +51,7 @@
 - Marketplace
   - Widget
   - Bundle
+- Card Builder
 - Organization
   - Team
     - User
